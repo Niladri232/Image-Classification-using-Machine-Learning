@@ -1,0 +1,14 @@
+from pathlib import Path
+
+IMAGE_SIZE = (64, 64)
+RAW_FEATURE_SHAPE = (32, 64)       # 2048 values
+WAVELET_FEATURE_SHAPE = (32, 64)   # 2048 values
+TOTAL_FEATURES = 4096
+
+PCA_VARIANCE = 0.95
+
+DEFAULT_TEST_SIZE = 0.20
+DEFAULT_RANDOM_STATE = 42
+
+RESULTS_DIR = Path("results")
+MODELS_DIR = Path("models")

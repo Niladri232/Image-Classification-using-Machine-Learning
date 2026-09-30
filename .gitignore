@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local dataset
+data/*
+!data/.gitkeep
+
+# Generated model artifacts
+models/*.joblib
+
+# Generated feature matrices / large artifacts
+results/*.npy
+results/**/*.npy
+
+# Generated plots
+results/*.png
+results/**/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets / local config
+.env

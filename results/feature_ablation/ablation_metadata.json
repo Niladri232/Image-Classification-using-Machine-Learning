@@ -1,0 +1,43 @@
+{
+  "experiment": "Controlled Feature Ablation",
+  "dataset_directory": "D:\\ML Project\\Celeb Dataset",
+  "number_of_images": 1800,
+  "number_of_classes": 17,
+  "classes": [
+    "Angelina Jolie",
+    "Brad Pitt",
+    "Denzel Washington",
+    "Hugh Jackman",
+    "Jennifer Lawrence",
+    "Johnny Depp",
+    "Kate Winslet",
+    "Leonardo DiCaprio",
+    "Megan Fox",
+    "Natalie Portman",
+    "Nicole Kidman",
+    "Robert Downey Jr",
+    "Sandra Bullock",
+    "Scarlett Johansson",
+    "Tom Cruise",
+    "Tom Hanks",
+    "Will Smith"
+  ],
+  "feature_representations": {
+    "raw": "2048 raw grayscale pixel features",
+    "wavelet": "2048 Haar wavelet features",
+    "hybrid": "2048 raw + 2048 Haar wavelet features"
+  },
+  "image_size": "64x64",
+  "test_size": 0.2,
+  "random_state": 42,
+  "pca_variance_target": 0.95,
+  "preprocessing": "StandardScaler + PCA fitted on training data only",
+  "classifier": {
+    "type": "SVM",
+    "kernel": "rbf",
+    "C": 10.0,
+    "gamma": "scale",
+    "probability": false
+  },
+  "test_set_reused_across_representations": true
+}
